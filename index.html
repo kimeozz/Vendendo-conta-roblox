@@ -1,0 +1,156 @@
+'''<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conta Roblox - Darkskin_zach | R$ 750</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: linear-gradient(135deg, #0a0a0f 0%, #1a1a2e 100%); color: white; min-height: 100vh; padding: 20px; }
+        .container { max-width: 600px; margin: 0 auto; }
+        header { text-align: center; padding: 30px 0; border-bottom: 3px solid #9b59b6; margin-bottom: 30px; }
+        h1 { font-size: 2.5rem; background: linear-gradient(135deg, #9b59b6, #00d4ff); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 15px; }
+        .urgency { background: linear-gradient(135deg, #ff4444, #cc0000); color: white; padding: 12px 25px; border-radius: 50px; display: inline-block; font-weight: bold; animation: pulse 2s infinite; }
+        @keyframes pulse { 0%,100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(255,68,68,0.7); } 50% { transform: scale(1.05); box-shadow: 0 0 0 10px rgba(255,68,68,0); } }
+        .card { background: rgba(255,255,255,0.05); border: 1px solid rgba(155,89,182,0.3); border-radius: 20px; padding: 30px; margin-bottom: 25px; backdrop-filter: blur(10px); }
+        .username { font-size: 2rem; color: #00d4ff; font-weight: bold; margin-bottom: 10px; text-align: center; }
+        .info { color: #888; text-align: center; margin-bottom: 20px; }
+        .investimento { background: rgba(255,170,0,0.1); border: 1px solid rgba(255,170,0,0.3); border-radius: 15px; padding: 20px; margin: 20px 0; text-align: center; }
+        .investimento-label { color: #ffaa00; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 5px; }
+        .investimento-valor { font-size: 1.8rem; color: #ffaa00; font-weight: bold; text-decoration: line-through; opacity: 0.7; }
+        .price-box { background: linear-gradient(135deg, rgba(0,255,136,0.1), rgba(0,255,136,0.05)); border: 2px solid #00ff88; border-radius: 20px; padding: 25px; margin: 25px 0; text-align: center; position: relative; overflow: hidden; }
+        .price-label { color: #00ff88; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 5px; }
+        .price { font-size: 3.5rem; color: #00ff88; font-weight: bold; text-shadow: 0 0 30px rgba(0,255,136,0.3); }
+        .economia { color: #ff4444; font-weight: bold; margin-top: 10px; }
+        .steps { background: rgba(155,89,182,0.1); border-left: 4px solid #9b59b6; padding: 20px; border-radius: 0 15px 15px 0; margin: 20px 0; }
+        .steps strong { color: #9b59b6; }
+        .steps ol { margin-left: 20px; margin-top: 10px; }
+        .steps li { margin-bottom: 8px; color: #ccc; }
+        .qr-section { text-align: center; padding: 30px 20px; }
+        .qr-box { background: white; padding: 20px; border-radius: 15px; display: inline-block; margin: 20px 0; box-shadow: 0 10px 30px rgba(0,0,0,0.5); }
+        .qr { width: 280px; height: 280px; background: #f0f0f0; border-radius: 10px; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+        .qr img { width: 100%; height: 100%; object-fit: contain; }
+        .pix-info { background: rgba(0,212,255,0.1); border: 1px solid rgba(0,212,255,0.3); border-radius: 15px; padding: 20px; margin-top: 20px; }
+        .pix-label { color: #00d4ff; font-size: 0.9rem; margin-bottom: 5px; }
+        .pix-key { font-size: 1.1rem; color: white; font-weight: bold; word-break: break-all; }
+        .btn-copy { background: #00d4ff; color: #0a0a0f; border: none; padding: 10px 20px; border-radius: 8px; margin-top: 10px; cursor: pointer; font-weight: bold; }
+        .discord { text-align: center; padding: 40px; background: linear-gradient(135deg, rgba(88,101,242,0.1), rgba(155,89,182,0.1)); border-radius: 20px; margin-top: 30px; border: 1px solid rgba(88,101,242,0.3); }
+        .discord-icon { font-size: 3rem; margin-bottom: 15px; }
+        .discord h2 { color: #5865F2; margin-bottom: 15px; }
+        .discord-user { font-size: 2rem; color: #5865F2; font-weight: bold; margin: 15px 0; display: inline-block; background: rgba(88,101,242,0.2); padding: 15px 40px; border-radius: 50px; border: 2px solid #5865F2; }
+        .btn { display: inline-block; padding: 18px 50px; background: linear-gradient(135deg, #5865F2, #4752C4); color: white; text-decoration: none; border-radius: 12px; font-weight: bold; font-size: 1.2rem; margin-top: 20px; transition: all 0.3s; }
+        .btn:hover { transform: translateY(-3px); box-shadow: 0 10px 30px rgba(88,101,242,0.4); }
+        footer { text-align: center; padding: 40px; color: #666; margin-top: 50px; border-top: 1px solid rgba(255,255,255,0.1); }
+        .garantia { background: rgba(0,255,136,0.1); border: 1px solid rgba(0,255,136,0.3); border-radius: 15px; padding: 20px; margin-top: 20px; text-align: center; }
+        .garantia-icon { font-size: 2rem; margin-bottom: 10px; }
+        @media (max-width: 600px) { h1 { font-size: 2rem; } .price { font-size: 3rem; } .qr { width: 250px; height: 250px; } .username { font-size: 1.5rem; } }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔥 Conta Roblox à Venda</h1>
+            <div class="urgency">⚡ APENAS 1 UNIDADE DISPONÍVEL</div>
+        </header>
+
+        <div class="card">
+            <div class="username">👤 @Darkskin_zach</div>
+            <p class="info">Conta criada em 2022 • Investimento de R$ 2.000,00 • Itens raros</p>
+            
+            <div class="investimento">
+                <div class="investimento-label">💎 Valor Investido</div>
+                <div class="investimento-valor">R$ 2.000,00</div>
+            </div>
+            
+            <div class="price-box">
+                <div class="price-label">🔥 Preço de Venda</div>
+                <div class="price">R$ 750,00</div>
+                <div class="economia">💰 Você economiza R$ 1.250,00!</div>
+            </div>
+            
+            <div class="steps">
+                <strong>📌 Como comprar:</strong>
+                <ol>
+                    <li>Faça o PIX usando o QR Code ou chave abaixo</li>
+                    <li>Envie o comprovante no Discord <strong>zaxkkj</strong></li>
+                    <li>Receba os dados da conta imediatamente!</li>
+                </ol>
+            </div>
+            
+            <div class="garantia">
+                <div class="garantia-icon">🛡️</div>
+                <strong>Garantia total:</strong> Acesso garantido ou seu dinheiro de volta!
+            </div>
+        </div>
+
+        <div class="card qr-section">
+            <h2 style="margin-bottom: 20px; color: #9b59b6;">💳 Pagamento via PIX</h2>
+            <p style="color: #888; margin-bottom: 20px;">Escaneie o QR Code ou use a chave PIX</p>
+            
+            <div class="qr-box">
+                <div class="qr">
+                    <!-- SUBSTITUA ESTA IMAGEM PELO SEU QR CODE DO PIX -->
+                    <img src="https://via.placeholder.com/280x280/000000/FFFFFF?text=COLE+SEU+QR+CODE+AQUI" alt="QR Code PIX" id="qrCode">
+                </div>
+            </div>
+            
+            <div class="pix-info">
+                <div class="pix-label">📧 Chave PIX (Gmail)</div>
+                <div class="pix-key" id="pixKey">nescauleityuwu@gmail.com</div>
+                <button class="btn-copy" onclick="copyPix()">📋 Copiar Chave</button>
+            </div>
+        </div>
+
+        <div class="discord">
+            <div class="discord-icon">💬</div>
+            <h2>Fale Comigo no Discord</h2>
+            <p style="color: #888; margin: 15px 0;">Dúvidas? Quer ver fotos do inventário? Me chama!</p>
+            <div class="discord-user">🎮 zaxkkj</div>
+            <br>
+            <a href="https://discord.com/users/zaxkkj" class="btn" target="_blank">Abrir Discord</a>
+            <p style="color: #5865F2; margin-top: 15px; font-size: 0.9rem;">⚡ Resposta rápida garantida!</p>
+        </div>
+
+        <footer>
+            <p style="font-size: 1.2rem; margin-bottom: 10px;">Conta Roblox Darkskin_zach</p>
+            <p style="color: #888;">Preço: R$ 750,00 • Pagamento via PIX • Entrega imediata</p>
+            <p style="margin-top: 20px; font-size: 0.9rem;">Não afiliado à Roblox Corporation</p>
+        </footer>
+    </div>
+
+    <script>
+        // Função para copiar chave PIX
+        function copyPix() {
+            const pixKey = document.getElementById('pixKey').textContent;
+            navigator.clipboard.writeText(pixKey).then(() => {
+                const btn = document.querySelector('.btn-copy');
+                btn.textContent = '✅ Copiado!';
+                setTimeout(() => {
+                    btn.textContent = '📋 Copiar Chave';
+                }, 2000);
+            });
+        }
+
+        // Contador de visitas (local)
+        let visits = localStorage.getItem('visits') || 0;
+        visits++;
+        localStorage.setItem('visits', visits);
+        console.log('Visitas:', visits);
+    </script>
+</body>
+</html>'''
+
+with open('/mnt/kimi/output/site-darkskin-atualizado.html', 'w', encoding='utf-8') as f:
+    f.write(site_atualizado)
+
+print("✅ Site atualizado criado!")
+print("\n📝 ALTERAÇÕES FEITAS:")
+print("=" * 50)
+print("✅ Conta criada em: 2022")
+print("✅ Valor investido: R$ 2.000,00 (riscado)")
+print("✅ Valor de venda: R$ 750,00")
+print("✅ Economia: R$ 1.250,00")
+print("✅ Chave PIX: nescauleityuwu@gmail.com")
+print("✅ Botão 'Copiar Chave PIX' adicionado")
+print("=" * 50)
+print("\n📁 Arquivo: site-darkskin-atualizado.html")
